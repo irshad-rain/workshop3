@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 25px;
+  background: #000; /* black */
+  color: #0f0; /* green text */
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0f0; /* neon green */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+form,
+#movie-list {
+  width: 700px;
+  margin: 0 auto 25px auto;
+  padding: 20px;
+  background: #0a0a0a; /* dark grey-black */
+  border: 2px solid #0f0; /* green border */
+  border-radius: 12px;
+  outline: 3px solid #00ff0020; /* soft green glow */
+}
+
+input,
+button {
+  padding: 10px;
+  margin: 6px 0;
+  border: 2px solid #0f0; /* green border */
+  border-radius: 8px;
+  background: #000; /* dark input */
+  color: #0f0; /* green text */
+}
+
+input::placeholder {
+  color: #22ff22; /* lighter gree*
